@@ -1,0 +1,1 @@
+bar.txt und foo.txt sind jetzt im Staging-Bereich hinzugefügt worden und sind nicht mehr untracked
